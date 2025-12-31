@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Page 1: Gift Box -->
+    <div id="gift-page" class="page active">
+        <div class="gift-page-decorative">
+            <div class="gift-silhouette gift-sil-1"></div>
+            <div class="gift-silhouette gift-sil-2"></div>
+        </div>
+        <div class="gift-page-background">
+            <div class="floating-hearts-gift">
+                <span class="heart-float">❤️</span>
+                <span class="heart-float">💕</span>
+                <span class="heart-float">💖</span>
+                <span class="heart-float">💗</span>
+                <span class="heart-float">💝</span>
+                <span class="heart-float">💓</span>
+                <span class="heart-float">💞</span>
+            </div>
+            <div class="sparkles-gift">
+                <span class="sparkle-gift">✨</span>
+                <span class="sparkle-gift">✨</span>
+                <span class="sparkle-gift">✨</span>
+                <span class="sparkle-gift">✨</span>
+                <span class="sparkle-gift">✨</span>
+            </div>
+        </div>
+        <div class="gift-container">
+            <h1 class="gift-main-title">A Special Gift For You 💝</h1>
+            <p class="gift-subtitle">Click on the gift box to discover what's inside...</p>
+            <div class="gift-wrapper-single">
+                <div class="gift-box-single" id="gift-box">
+                    <div class="gift-ribbon-vertical"></div>
+                    <div class="gift-ribbon-horizontal"></div>
+                    <div class="gift-bow-main">
+                        <div class="bow-center"></div>
+                        <div class="bow-loop left"></div>
+                        <div class="bow-loop right"></div>
+                        <div class="bow-tail left"></div>
+                        <div class="bow-tail right"></div>
+                    </div>
+                    <div class="gift-lid-single"></div>
+                    <div class="gift-body-single">
+                        <div class="gift-shine"></div>
+                    </div>
+                </div>
+            </div>
+            <p class="gift-hint">💌 Something beautiful awaits inside...</p>
+        </div>
+    </div>
+
+    <!-- Page 2: Teddy Bear -->
+    <div id="teddy-page" class="page">
+        <div class="teddy-page-background">
+            <div class="couple-silhouettes">
+                <div class="silhouette silhouette-1"></div>
+                <div class="silhouette silhouette-2"></div>
+                <div class="silhouette silhouette-3"></div>
+            </div>
+            <div class="teddy-rose-petals"></div>
+            <div class="teddy-sparkles">
+                <span class="teddy-sparkle">✨</span>
+                <span class="teddy-sparkle">✨</span>
+                <span class="teddy-sparkle">✨</span>
+                <span class="teddy-sparkle">✨</span>
+                <span class="teddy-sparkle">✨</span>
+                <span class="teddy-sparkle">✨</span>
+                <span class="teddy-sparkle">✨</span>
+            </div>
+            <div class="teddy-love-words">
+                <span class="love-word">Love</span>
+                <span class="love-word">Forever</span>
+                <span class="love-word">Together</span>
+                <span class="love-word">Always</span>
+            </div>
+        </div>
+        <div class="teddy-container">
+            <div class="teddy-glow-effect"></div>
+            <div class="teddy-bear-wrapper">
+                <div class="teddy-frame-decoration"></div>
+                <img id="teddy-photo" src="teddy.jpeg" alt="Teddy Bear" class="teddy-image">
+                <div class="teddy-heart-badge">❤️</div>
+                <div class="teddy-hearts-around">
+                    <span class="heart-around">💕</span>
+                    <span class="heart-around">💖</span>
+                    <span class="heart-around">💗</span>
+                    <span class="heart-around">💝</span>
+                </div>
+            </div>
+            <div class="teddy-message-wrapper">
+                <p class="teddy-message">I have something special for you! 💕</p>
+                <p class="teddy-submessage">This teddy bear carries all my love and wishes for you</p>
+            </div>
+            <button class="continue-btn" id="continue-btn">
+                <span class="btn-text">Continue to Surprise</span>
+                <span class="btn-heart">💝</span>
+            </button>
+        </div>
+        <canvas id="hearts-canvas"></canvas>
+    </div>
+
+    <!-- Page 3: Main Page with Rose Petals -->
+    <div id="main-page" class="page">
+        <div class="main-page-background">
+            <div class="couple-silhouettes-main">
+                <div class="silhouette-main silhouette-main-1"></div>
+                <div class="silhouette-main silhouette-main-2"></div>
+                <div class="silhouette-main silhouette-main-3"></div>
+            </div>
+        </div>
+        <canvas id="petals-canvas"></canvas>
+        <div class="main-container">
+            <h1 class="main-greeting">Happy New Year 2026</h1>
+            <div class="photo-section">
+                <div class="photo-wrapper">
+                    <img id="couple-photo" src="photo.jpeg" alt="Our Photo Together">
+                </div>
+            </div>
+            <div class="letter-box-section">
+                <div class="letter-box" id="letter-box">
+                    <div class="letter-box-top">
+                        <div class="letter-seal">💌</div>
+                    </div>
+                    <div class="letter-box-body">
+                        <p class="letter-box-text">Click to open your letter</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Letter Modal -->
+        <div id="letter-modal" class="letter-modal">
+            <div class="letter-modal-overlay"></div>
+            <div class="letter-content">
+                <button class="close-letter" id="close-letter">×</button>
+                <div class="letter-paper">
+                    <div class="letter-border"></div>
+                    <div class="letter-text-content">
+                        <p class="letter-message">
+                            Helloo babbyyy😘<br><br>
+                            Happiest neww yearrr to youuu my loveee🎀 I want too spendd my whole lifee with youu🥰, will always support youu😁, never ever leave youu 🫠,never worryy about me cheating on youu😤 and lastlyy I lovee youuu alottt babeee🥰🎀😘🫂
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="background-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+        <source src="music.ogg" type="audio/ogg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Compact Music Player Widget -->
+    <div class="compact-music-player" id="compact-music-player">
+        <div class="compact-cover">
+            <div class="compact-cover-icon">💕</div>
+            <div class="compact-cover-wave"></div>
+        </div>
+        <button class="compact-play-btn" id="compact-play-btn" title="Play/Pause">
+            <span class="compact-play-icon">▶</span>
+            <span class="compact-pause-icon">⏸</span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
